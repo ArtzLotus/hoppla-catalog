@@ -5,11 +5,15 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  /* Daftarkan warna brand Hoppla di sini */
+  --color-brand-primary: #cae380;      /* Warna hijau utama */
+  --color-brand-primary-hover: #f33c34;/* Warna -- saat di-hover */
+  --color-brand-bg: #e0e7ff;           /* Warna -- untuk bg-aktif */
+  --color-brand-dark: #1e1b4b;         /* Warna teks gelap */
+  --color-brand-primary-text: #b9ff01; /* Warna teks untuk elemen utama */
+  --color-brand-secondary-text: #f8f200; /* Warna teks untuk elemen sekunder */
+  --color-brand-tertiary-text: #f33c34; /* Warna teks untuk elemen tersier */
 }
 
 @media (prefers-color-scheme: dark) {
